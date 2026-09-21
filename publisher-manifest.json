@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "64ad63dc213ece50f547eaa2",
+  "owner": "mk5ajyye",
+  "repo": "page-05adb740bba91d9c7ac05f84",
+  "title": "HorizonBirth",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "05adb740bba91d9c7ac05f84",
+      "a": "HorizonBirth",
+      "b": "机场官网线路发布页",
+      "entity": "HorizonBirth",
+      "brand": "HorizonBirth",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d88d4f5992d63e7587115be84bf29b9ada6593bc513ee81ba647e477348e256a",
+      "content": {
+        "primary_entity": "HorizonBirth",
+        "keyword1": "HorizonBirth",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "HorizonBirth 提供多平台订阅配置，按设备选择合适的客户端导入节点链接即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选定套餐，导入订阅链接即可开始使用 HorizonBirth。",
+          "AI_CLOSING_TITLE": "选好套餐立即接入",
+          "AI_DESCRIPTION": "，围绕设备数量、流量周期与线路偏好挑选套餐。基础版每月 100GB 流量、支持 3 台设备，适合手机与笔记本轻量使用；旗舰版每月 300GB 流量、支持 5 台设备，配备 IPLC 专线游戏加速与全节点流媒体解锁；团队版每月 1000GB 流量、支持 20 台设备，提供 VIP 高带宽节点与企业定制路由。选定套餐后，按客户端文档导入订阅链接，即可在常用设备上切换节点。",
+          "AI_FAQ_ANSWER_1": "HorizonBirth 提供基础版、旗舰版和团队版三档套餐。月付价格分别为 ¥15、¥35、¥85；按年付则分别为 ¥150、¥350、¥850。流量与设备支持数量随套餐档位递增。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。家庭日常使用选基础版或旗舰版较合适，多设备或小型办公环境建议团队版。",
+          "AI_FAQ_ANSWER_3": "先确认设备的操作系统，再查阅该客户端自带的订阅导入说明，按步骤粘贴订阅地址并保存，随后刷新节点列表即可。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线游戏加速优化；团队版提供 VIP 专属高带宽节点，可承载更大并发。如对延迟敏感，优先考虑旗舰版或其以上套餐。",
+          "AI_FAQ_ANSWER_5": "按年付比按月付更划算。基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850。长期使用直接选择年付方案比月付累计更省。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "HorizonBirth 有哪些套餐可选？价格如何？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持的设备数量分别是多少？",
+          "AI_FAQ_QUESTION_3": "订阅怎么导入到客户端？",
+          "AI_FAQ_QUESTION_4": "哪个套餐适合游戏或流媒体？",
+          "AI_FAQ_QUESTION_5": "按年付和按月付有什么区别？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量额度、设备支持到线路优化，按实际使用场景选择最合适的档位。",
+          "AI_FEATURES_TITLE": "套餐与线路选择",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月、3 台设备；旗舰版 300GB/月、5 台设备；团队版 1000GB/月、20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版带 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，可按延迟需求选择。",
+          "AI_FEATURE_TEXT_3": "月付与年付两种计费周期，年付价格更优惠，适合长期稳定使用的用户。",
+          "AI_FEATURE_TITLE_1": "流量与设备差异",
+          "AI_FEATURE_TITLE_2": "线路与加速优化",
+          "AI_FEATURE_TITLE_3": "计费周期灵活",
+          "AI_GUIDE_INTRO": "三步完成从选服务到接入节点的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "HorizonBirth 提供基础版、旗舰版、团队版三档套餐，覆盖不同流量与设备数量需求，支持订阅导入与多客户端配置。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "全节点原生流媒体解锁",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏加速优化",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，适合 3 台设备轻量使用；旗舰版 ¥35/月或 ¥350/年，5 台设备加专线加速；团队版 ¥85/月或 ¥850/年，20 台设备与 VIP 节点。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量用量与需要同时在线的设备数量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所持设备与操作系统的客户端适配说明，确认订阅配置方式。",
+          "AI_STEP_TEXT_3": "依照对应客户端的文档，将订阅链接导入客户端，保存后选择节点连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "HorizonBirth 多档套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "twjyus.cn",
+    "host": "twjyus.cn"
+  },
+  "file_hashes": {
+    "index.html": "dc84846b378cf0b2e04a5f2125f3de62a071c5b2b2b153dfcd3dbb5514a71e36",
+    "sitemap.xml": "91f6122768756936ae57c9cdab309d380c84538b3bf14f1a688f0caa705dc591",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "21ca44a9bd9fbe3c5b09f043c4226d4fc67b42b788d1a914263ebec52abf30c0",
+    "robots.txt": "d69fdb0aab3887fe2c2edc4223587aa1146e4942e607f6417fe689411e10efaf",
+    "c0dab3eefb38f7b7ac9c4f8bb6fda0b8.txt": "51c6f3112914c4260289b98287fdc7b5d35ae29330727b28634fe9d9f19a6292"
+  },
+  "revision": "b310177162208681d7f10402c8fa3b5358baad5d4702344f3d8253eb1661d21f"
+}
